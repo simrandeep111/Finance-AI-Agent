@@ -1,0 +1,13 @@
+flask 
+flask-cors 
+langchain-groq 
+langgraph 
+python-dotenv 
+requests
+pandas
+yfinance
+flask[async]
+scipy
+langchain-community
+langchain-core
+duckduckgo-search
