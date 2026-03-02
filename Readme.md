@@ -35,11 +35,11 @@ An intelligent finance assistant powered by **LangGraph**, **LangChain**, and **
 
 ```
 finance-ai-agent/
-├── backend/
+├── Server/
 │   ├── app.py              # Flask API + LangGraph agent workflow
 │   ├── cache/              # Auto-generated stock data cache
 │   └── requirements.txt
-├── frontend/
+├── Client/
 │   ├── src/
 │   │   ├── components/     # React components (Chat, StockChart, News, etc.)
 │   │   ├── App.jsx
@@ -61,12 +61,12 @@ finance-ai-agent/
 
 ---
 
-### 🔧 Backend Setup
+### 🔧 Server Setup
 
 ```bash
 # Clone the repo
 git clone https://github.com/simrandeep111/Finance-AI-Agent.git
-cd finance-ai-agent/backend
+cd finance-ai-agent/Server
 
 # Create and activate a virtual environment
 python -m venv venv
@@ -82,14 +82,14 @@ GROQ_API_KEY = "your_groq_api_key_here"
 python app.py
 ```
 
-The backend will start at `http://localhost:5000`
+The Server will start at `http://localhost:5000`
 
 ---
 
-### 🖥️ Frontend Setup
+### 🖥️ Client Setup
 
 ```bash
-cd ../frontend
+cd ../Client
 
 # Install dependencies
 npm install
@@ -98,7 +98,7 @@ npm install
 npm start
 ```
 
-The frontend will run at `http://localhost:3000`
+The Client will run at `http://localhost:3000`
 
 ---
 
